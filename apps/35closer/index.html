@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>35Closer Timer — Claude 작업 중 화면 꺼짐 방지·멀티계정 타이머 앱 | GeunHu Kim</title>
-  <meta name="description" content="35Closer Timer는 Claude Code 작업 중 화면 꺼짐과 잠금을 막아주는 macOS/Windows 데스크톱 타이머입니다. 충전 중 자동 절전 제어, 멀티계정 전환, 사용량 추적을 제공합니다. GitHub에서 무료 다운로드.">
-  <meta name="keywords" content="35Closer, 클로저 타이머, 화면 꺼짐 방지, caffeinate, 절전 제어, Claude 멀티계정, Claude Code, 화면 잠금 방지, 데스크톱 타이머, 맥 타이머, keep awake">
+  <title>35Closer Timer — Mac AI 작업용 타이머와 절전 제어</title>
+  <meta name="description" content="Claude Code와 Codex 같은 AI 코딩 도구를 Mac에서 오래 실행할 때 타이머와 유휴 절전 설정을 관리하는 데스크톱 앱입니다. 클램셸 책상 작업 프리셋과 작업 활동 보호 기능을 제공합니다.">
+  <meta name="keywords" content="35Closer, Mac AI 코딩, Claude Code, Codex, Mac 절전 타이머, 유휴 절전, 클램셸 모드, macOS 전원 관리">
   <meta name="author" content="GeunHu Kim">
   <link rel="canonical" href="https://delight0517.github.io/releasepilot-reports/apps/35closer/">
   <link rel="icon" type="image/png" href="icon.png">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="35Closer Timer — 자리를 비워도 작업이 끊기지 않게">
-  <meta property="og:description" content="Claude 작업 중 화면 꺼짐·잠금 방지, 멀티계정 전환, 사용량 추적을 하나로.">
+  <meta property="og:title" content="35Closer Timer — Mac AI 작업용 타이머와 절전 제어">
+  <meta property="og:description" content="Mac에서 AI 코딩 작업을 오래 실행할 때 타이머와 유휴 절전 설정을 관리합니다.">
   <meta property="og:image" content="https://delight0517.github.io/releasepilot-reports/apps/35closer/icon-180.png">
   <meta property="og:url" content="https://delight0517.github.io/releasepilot-reports/apps/35closer/">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="35Closer Timer — 자리를 비워도 작업이 끊기지 않게">
-  <meta name="twitter:description" content="화면 꺼짐 방지 · 멀티계정 전환 · 사용량 추적 데스크톱 타이머.">
+  <meta name="twitter:title" content="35Closer Timer — Mac AI 작업용 타이머와 절전 제어">
+  <meta name="twitter:description" content="Mac AI 코딩 작업을 위한 타이머, 유휴 절전 설정, 작업 활동 보호.">
 
   <!-- JSON-LD: SoftwareApplication (AI 검색에 잡히도록) -->
   <script type="application/ld+json">
@@ -26,16 +26,14 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "35Closer Timer",
-    "operatingSystem": "macOS, Windows",
+    "operatingSystem": "macOS",
     "applicationCategory": "UtilityApplication",
     "applicationSubCategory": "Keep Awake / Automation Timer",
     "url": "https://delight0517.github.io/releasepilot-reports/apps/35closer/",
-    "downloadUrl": "https://github.com/delight0517/35Closer-App/releases",
     "softwareVersion": "1.1.0",
     "author": {"@type": "Person", "name": "GeunHu Kim", "url": "https://delight0517.github.io/releasepilot-reports/"},
-    "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
-    "description": "Claude Code 작업 중 화면 꺼짐과 잠금을 막는 macOS/Windows 데스크톱 타이머. 충전 중일 때만 자동으로 절전을 제어하고, Claude 멀티계정 전환과 사용량 추적을 제공한다.",
-    "featureList": ["충전 중 자동 화면 꺼짐 방지", "Claude 멀티계정 전환", "예약 메시지·사용량 추적", "배터리 보호 (충전 시에만 동작)"]
+    "description": "Claude Code와 Codex 같은 AI 코딩 도구를 Mac에서 실행할 때 타이머와 유휴 절전 설정을 관리하는 macOS 데스크톱 앱이다.",
+    "featureList": ["집중 타이머", "유휴 절전 계획", "Claude Code 및 Codex 활동 보호", "클램셸 책상 작업 프리셋", "메뉴 막대 상태 표시"]
   }
   </script>
 
@@ -46,11 +44,11 @@
     "@type": "FAQPage",
     "mainEntity": [
       {"@type": "Question", "name": "35Closer Timer는 어떤 앱인가요?",
-       "acceptedAnswer": {"@type": "Answer", "text": "35Closer Timer는 Claude Code 등 자동화 작업 중 화면이 꺼지거나 잠기는 것을 막아주는 macOS/Windows 데스크톱 타이머입니다. 충전 중일 때만 동작해 배터리를 보호합니다."}},
-      {"@type": "Question", "name": "화면 꺼짐 방지가 어떻게 동작하나요?",
-       "acceptedAnswer": {"@type": "Answer", "text": "충전 중(AC 전원)일 때만 caffeinate 기반 절전 제어를 활성화해 디스플레이·시스템 절전과 스크린세이버·화면 잠금을 모두 막습니다. 배터리 상태에서는 평소처럼 동작해 배터리를 보호합니다."}},
-      {"@type": "Question", "name": "멀티계정 기능은 무엇인가요?",
-       "acceptedAnswer": {"@type": "Answer", "text": "Claude Code의 여러 계정을 원격에서 전환하고, 다른 세션에 지정한 시각에 메시지를 예약 전송하는 기능을 제공합니다. 자리를 비워도 작업 흐름이 끊기지 않습니다."}}
+       "acceptedAnswer": {"@type": "Answer", "text": "35Closer Timer는 Mac에서 집중 타이머를 실행하고 유휴 시간에 따른 절전 동작을 관리하는 macOS 앱입니다. Claude Code와 Codex 작업 활동을 감지해 자동 절전을 보류하도록 설정할 수 있습니다."}},
+      {"@type": "Question", "name": "AI 작업 중 절전은 어떻게 관리하나요?",
+       "acceptedAnswer": {"@type": "Answer", "text": "사용자가 타이머 종료 동작이나 유휴 절전 계획을 설정할 수 있습니다. Claude Code와 Codex 활동 보호 설정은 해당 도구의 프로세스 및 기록 활동 신호에 따라 앱의 유휴 절전 동작을 보류합니다. macOS 자체 전원 예약 등 모든 절전 원인을 막는 것은 아닙니다."}},
+      {"@type": "Question", "name": "덮개를 닫고 작업할 수 있나요?",
+       "acceptedAnswer": {"@type": "Answer", "text": "클램셸 프리셋은 전원과 외부 모니터, 입력 기기를 갖춘 책상 작업용 설정을 빠르게 적용합니다. 실제 덮개 닫힘 사용에는 Mac과 연결 환경의 macOS 요구 조건이 적용됩니다."}}
     ]
   }
   </script>
@@ -79,29 +77,34 @@
   <div class="wrap">
     <div class="hero">
       <img class="icon" src="icon.png" alt="35Closer Timer 앱 아이콘">
-      <div class="tag">KEEP AWAKE · AUTOMATION TIMER</div>
+      <div class="tag">MAC AI WORK · TIMER · POWER</div>
       <h1>35Closer Timer</h1>
-      <p class="desc">Claude Code 작업 중 <strong>화면이 꺼지고 잠기는 것</strong>을 막아주는 데스크톱 타이머. 자리를 비워도 작업이 끊기지 않습니다.</p>
+      <p class="desc">Claude Code나 Codex를 켜 둔 채 자리를 비울 때, <strong>타이머와 유휴 절전 동작</strong>을 한곳에서 관리하는 Mac 앱입니다.</p>
       <div>
-        <span class="badge">🔋 충전 중 자동 동작</span>
-        <span class="badge">👥 멀티계정 전환</span>
-        <span class="badge">⏰ 예약 메시지</span>
+        <span class="badge">macOS 앱</span>
+        <span class="badge">Claude Code · Codex 활동 보호</span>
+        <span class="badge">클램셸 책상 프리셋</span>
       </div>
-      <a class="cta" href="https://github.com/delight0517/35Closer-App/releases">GitHub에서 무료 다운로드</a>
+      <a class="cta" href="https://github.com/delight0517/35Closer-App/releases/latest">GitHub 릴리즈 확인</a>
+      <p class="meta">현재 공개 릴리즈의 서명·공증 상태와 macOS 설치 안내를 확인한 뒤 설치하세요. 최신 소스 버전과 공개 설치본이 일치하는지는 확인 중입니다.</p>
     </div>
 
     <div class="feats">
       <div class="feat">
-        <h3>🔋 화면 꺼짐 방지 (충전 중만)</h3>
-        <p>충전 중(AC 전원)일 때만 절전 제어를 활성화해 디스플레이 절전·스크린세이버·화면 잠금·시스템 잠자기를 모두 막습니다. 배터리 상태에서는 평소처럼 동작해 배터리를 보호합니다.</p>
+        <h3>AI 코딩 작업 중 유휴 절전 보류</h3>
+        <p>Claude Code와 Codex의 프로세스·기록 활동 신호를 보고 앱의 자동 유휴 절전을 보류하도록 설정할 수 있습니다. OS 전원 예약 등 35Closer가 관리하지 않는 절전까지 막는 기능은 아닙니다.</p>
       </div>
       <div class="feat">
-        <h3>👥 Claude 멀티계정 전환</h3>
-        <p>여러 Claude 계정을 원격에서 손쉽게 전환합니다. 로그인 인증은 브라우저 OAuth로 한 번만 거치면 되고, 이후 전환은 자동입니다.</p>
+        <h3>작업이 끝날 때 Mac 동작 정하기</h3>
+        <p>집중 타이머 종료 시 절전·재시작·종료·알림만 중에서 선택할 수 있습니다. 자동 절전은 유휴 시간과 작업 활동 보호 설정을 따릅니다.</p>
       </div>
       <div class="feat">
-        <h3>⏰ 예약 메시지 & 사용량 추적</h3>
-        <p>다른 세션에 지정한 시각에 메시지를 자동 전송하는 예약 기능과, 세션별 사용량 추적을 제공합니다. 자리를 비워도 작업 흐름이 끊기지 않게 돕습니다.</p>
+        <h3>덮개를 닫는 책상 작업 프리셋</h3>
+        <p>클램셸 환경에서 쓰는 전원 계획과 AI 작업 활동 보호 설정을 빠르게 적용합니다. 실제 덮개 닫힘 동작은 전원·외부 디스플레이 등 Mac 환경 요건에 따라 달라집니다.</p>
+      </div>
+      <div class="feat">
+        <h3>현재 공개 배포 상태</h3>
+        <p>공개 릴리즈가 최신 소스와 일치하는지, Developer ID 서명·공증을 통과했는지 확인 중입니다. 앱 소스에는 macOS 기능이 있지만 최신 소스 버전은 1.1.0+38이며, 공개 설치 가능 버전으로 확인된 것은 아닙니다.</p>
       </div>
     </div>
 
