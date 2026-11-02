@@ -28,3 +28,8 @@ Version 0.1.0 / build 20260917.1
 - [ ] 개발자 계정 등록, 공개 서비스 프로필, 견적·요청 매칭, 거래 기능(후속 단계).
 
 이 페이지는 등록 완료/서버 접수/자동 상담을 가장하지 않는다. 초안 내용은 페이지에서 외부 API에 보내거나 localStorage에 저장하지 않는다.
+
+### 2026-10-30 · public page readback (partial)
+
+- The public App Studio URL `https://delight0517.github.io/releasepilot-reports/app-studio/` returned HTTP 200 and `text/html`. The fetched 11,801-byte page SHA-256 matched local `app-studio/index.html` exactly (`a1ed35abdf1eb360dbd915790f32380424b9ee3dfbec8bfcca8e8f660d5b0f65`). The page title, canonical URL and public contact email were present.
+- This verifies the public page response and content match. Mobile visual interaction, actual email-app handoff/send/receipt, and live consultation response operations remain unverified. No form was submitted and no email was sent.
