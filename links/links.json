@@ -1,11 +1,12 @@
 [
   { "label": "무기고 허브", "sub": "김근후 전체 소개", "url": "../about/", "emoji": "🗺️", "pinned": true, "big": true },
+  { "label": "세콤 (Secom) AI 긱 헌터", "sub": "대중교통 손실 & 시간표 최적화 지능형 공고 발굴기", "url": "../secom-hunter/", "emoji": "🛡️", "pinned": true, "big": true },
+  { "label": "앱 개발", "sub": "포트폴리오", "url": "../dev-portfolio/", "emoji": "🧩", "pinned": true },
   { "label": "영상 편집자", "sub": "포트폴리오", "url": "../video-editor/", "emoji": "🎬", "pinned": true, "image": "https://img.youtube.com/vi/wlY23yU8i[REDACTED]" },
   { "label": "3D 게임 아티스트", "sub": "취업용 포트폴리오", "url": "../game-artist/", "emoji": "🗡️", "pinned": true },
   { "label": "배우", "sub": "포트폴리오", "url": "../acting/", "emoji": "🎭", "image": "https://img.youtube.com/vi/BMuR4FHYzeA/hqdefault.jpg" },
   { "label": "무대 위 김근후", "sub": "영상·기획서·글", "url": "../stage/", "emoji": "🎤", "image": "https://img.youtube.com/vi/5EC3WFHOcQ8/hqdefault.jpg" },
   { "label": "포트폴리오 아카이브", "sub": "사진·3D·영상·웹툰·글", "url": "../portfolio/", "emoji": "🗂️", "image": "https://img.youtube.com/vi/m8tRk_qcyUo/hqdefault.jpg" },
-  { "label": "앱 개발", "sub": "포트폴리오", "url": "../dev-portfolio/", "emoji": "🧩" },
   { "label": "비주얼 디자인", "sub": "포트폴리오", "url": "../design/", "emoji": "🎨" },
   { "label": "3D 오브젝트", "sub": "포트폴리오", "url": "../3d-work/", "emoji": "🧱" },
   { "label": "매거진", "sub": "글", "url": "../articles/", "emoji": "📰" },
