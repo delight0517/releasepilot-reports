@@ -19,3 +19,9 @@ Project: releasepilot-reports document site, main. Publish aggregate verified to
 - Allowed QA target: local static page at `game-artist/journey-desert/`, its parent portfolio link, and public HTTPS page/images after the user-requested publication. Do not change or publish unrelated apps, game worlds, private logs, credentials, personal conversation screenshots, or full project archives.
 - Dependencies: images and captions from canonical OASIS Journey Desert project `C:\Users\delig\Documents\Codex\2026-10-20\new-chat\work\luanti_resume\tools\journey-desert\mesh-scene-v02` and its authorized QA captures/references only. Retain original source images and QA evidence; copy only selected public-view images into this website. Dune Survival remains a separate project; no Dune source/world edits.
 - User-state/publication: no user account state touched. Request explicitly asks that viewers see the journey on the public development site, so publishing this dedicated page and selected relevant images is within scope; no other assets are authorized.
+
+## 2026-11-03 — Preserve and classify untracked ReleasePilot content
+
+- Two `ops-calendar/runs/` records for `artstation-monthly-sync` (2026-09-02 and 2026-09-03) match the registered task ID and the `scripts/oplog.py` schema. They are real run evidence and are committed with this task; no push/publication was performed.
+- Preserve these three untracked files until their original source, owner, and intended disposition are confirmed: `ASC_RECOVERY_STATUS_2026-09-07.md`, `apps/everytime-reminder/thumb.jpg`, and `docs/article_20260904.html`.
+- The article currently contains example placeholder source URLs. Do not publish it until its source links and factual content are verified. No file was deleted or staged as part of resolving this TODO.
